@@ -1,0 +1,12 @@
+__pycache__/
+.idea/
+*.pyc
+*.pth
+*.onnx
+
+# 数据集不放进仓库（约 270MB）
+data/
+fruits/
+
+# 训练过程生成的重复图
+plot_*.png
